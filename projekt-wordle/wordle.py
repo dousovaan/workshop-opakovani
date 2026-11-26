@@ -7,5 +7,20 @@
 
 import logika
 
+ZNACKY = {"spravne": "+", "jinde": "?", "neni": "-"}
+hadane  = []
+vysledek = []
+pozice = logika.vyhodnot(hadej, vysledek)
+
 print("Wordle")
 print(f"Hádáš slovo o {logika.DELKA_SLOVA} písmenech a máš {logika.POCET_POKUSU} pokusů.")
+def vypis_pokus(hadej, vysledek):
+    for [i] in pozice:
+
+print(ZNACKY[i], end=" ")
+
+vypis_pokus("KABAT", "KOCKA")
+
+def nacti_slovo():
+    while True:
+        slovo = logika.uprav_vstup(input("Tvůj pokus: "))

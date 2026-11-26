@@ -18,7 +18,7 @@ Modul je soubor s Pythonem, ze kterého si jiné soubory půjčují funkce.
 from random import randrange, choice    # vybrané funkce
 randrange(1, 7)
 
-import random                           # celý modul
+import random                           # celý modul, (přiklad: mohu použít když mám dva odlištné, tak je přinosnější mít název modulu)
 random.randrange(1, 7)                  # funkce se volá s tečkou
 ```
 

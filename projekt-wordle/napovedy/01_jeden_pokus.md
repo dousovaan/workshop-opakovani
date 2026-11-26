@@ -14,6 +14,8 @@ vysledek = []
 for i in range(DELKA_SLOVA):
     if hadane[i] == tajne[i]:
         vysledek.append("spravne")
+
+        
     ...
 return vysledek
 ```

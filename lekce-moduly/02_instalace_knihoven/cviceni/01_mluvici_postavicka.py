@@ -9,3 +9,8 @@
 #    v seznamu není, vypiš, ze kterých jde vybírat.
 
 
+def kravicka_rika (text)
+
+
+
+    kravicka.kravicka_rika ("čusík džusík")
